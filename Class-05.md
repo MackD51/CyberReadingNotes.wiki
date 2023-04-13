@@ -34,3 +34,11 @@ Each of these tasks required its own program or command: one to change directori
 ![](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%3Fid%3DOIP.5ZUefLqik2UkQy7R7Ee-HAHaHl%26pid%3DApi&f=1&ipt=6be155a526a73929a891b79b3c5ee89e5a9ce6791422bd66beeba270fd3aa0d9&ipo=images)
 
 Source: https://www.pngall.com/linux-png/download/52295
+
+Resources
+
+_The Linux command line for beginners_. (n.d.). Ubuntu. https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
+
+## Things I want to know more about
+
+* Learn basic commands and practice writing prompts.
