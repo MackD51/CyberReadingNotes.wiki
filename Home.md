@@ -21,11 +21,13 @@ Resources
 
 Robertson, J. & Riley, M. (2018, October 4). _The Big Hack: How China Used a Tiny Chip to Infiltrate U.S. Companies_. Bloomberg. https://www.bloomberg.com/news/features/2018-10-04/the-big-hack-how-china-used-a-tiny-chip-to-infiltrate-america-s-top-companies?leadSource=uverify%20wall
 
-**NOTES**
+# **NOTES:**
+
+## Things I want to know more about
 
 **Recent "Hardware Hacks" News:**
 
-* FBI issued a warning against using free public phone chargers. These USB ports are able to infect user's devices with malware and software that could potentially give hackers an access to the user's phones, tablets and computers. This attack is known as "Juice Jacking."
+* FBI issued a warning against using free public phone chargers. These USB ports are able to infect user's devices with malware and software that could potentially give hackers an access to the user's phones, tablets and computers. This attack is known as _**"Juice Jacking"**_.
 
 Source: https://nypost.com/2023/04/10/fbi-issues-scary-warning-about-public-phone-charging-stations/
 
