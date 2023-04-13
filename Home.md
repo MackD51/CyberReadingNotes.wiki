@@ -26,5 +26,6 @@ Robertson, J. & Riley, M. (2018, October 4). _The Big Hack: How China Used a Tin
 **Recent "Hardware Hacks" News:**
 
 * FBI issued a warning against using free public phone chargers. These USB ports are able to infect user's devices with malware and software that could potentially give hackers an access to the user's phones, tablets and computers. This attack is known as "Juice Jacking."
+
 Source: https://nypost.com/2023/04/10/fbi-issues-scary-warning-about-public-phone-charging-stations/
 
