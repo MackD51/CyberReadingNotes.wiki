@@ -1,4 +1,4 @@
-#  **Reading notes for Class 08: Command Prompt: What it is and how to use it**
+#  **Reading notes for Class 09: Command Prompt: What it is and how to use it**
 
 **1. What is the Command Prompt?**
 
