@@ -6,7 +6,6 @@
 
 **2. Use analogies from your previous background to explain what happens during the booting process?**
 
-* 
 
 **3. What is the “Power On Self Test”?**
 
