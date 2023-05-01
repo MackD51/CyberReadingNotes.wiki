@@ -1,14 +1,14 @@
 #  **Reading notes for Class 05: Windows Command Line Tools**
 
-## **What is an SMB Port? A Detailed Description of Ports 445 + 139 **
+## What is an SMB Port? A Detailed Description of Ports 445 + 139 
 
 The SMB protocol is a way for computers to communicate with each other and share access to files, printers, data, etc.
 
-## **How Does the SMB Protocol Work? **
+## How Does the SMB Protocol Work? 
 
 SMB works on a response - request basis, where a client makes a request and the server responds to that request. after connection is established, it allows users or applications different resources, such as printers, mail slots, etc. SMB allows them to open, read, create, update, and move files on the remote server.
 
-## **What are the SMB Protocol Dialects? **
+## What are the SMB Protocol Dialects? 
 
 * SMB 1.0 (1984) - for file sharing in DOS.
 
@@ -36,17 +36,17 @@ SMB works on a response - request basis, where a client makes a request and the 
 
 * SMB 3.1.1 (2015) - added support for advanced encryption.
 
-## **What are Ports 139 and 445? **
+## What are Ports 139 and 445? 
 
 * Port 139 is used by SMB dialects that communicate over NetBios. Printers and serial ports communicate using this port.
 
 * Port 445 allows SMB to communicate across the internet.
 
-## **Are Open Ports Dangerous? **
+## Are Open Ports Dangerous? 
 
 Open ports can be dangerous when the service listening to the port is misconfigured, vulnerable to exploits, etc. But they are necessary to communicate across the internet.
 
-## **How to Keep Ports 139 and 445 Secure **
+## How to Keep Ports 139 and 445 Secure 
 
 * Avoid exposing SMB ports
 
