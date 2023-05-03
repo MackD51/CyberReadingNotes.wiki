@@ -32,8 +32,19 @@ Like everything else, it is safe to change the registry's settings if you know w
 
   * Enable Windows Defender's Secret Crapware Blocker
 
+  * Block User Accounts from running specific APPs
+
+  * Change the Manufacturer Name of your PC
+
+  * and many others.
+
 
 References
 
-Hoffman, C. (2018, Oct 22). 
+Hoffman, C. (2018, Oct 22). _Windows Registry Demystified: What You Can Do With It._ https://www.howtogeek.com/370022/windows-registry-demystified-what-you-can-do-with-it/
+
+
+## Things I want to know more about
+
+* Research more about different configuration settings that can be changed in my Windows Registry without damaging the system and try changing them myself.
 
