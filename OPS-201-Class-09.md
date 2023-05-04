@@ -58,4 +58,4 @@ Tedder, D. (2017, January 11). _So, You Want to Write an SOP._ https://www.think
 
 ## Things I want to know more about
 
-* Real examples of companies' SOPs 
+* Find real SOP examples 
