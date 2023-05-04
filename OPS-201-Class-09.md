@@ -12,6 +12,18 @@ There are no hard-written rules for writing SOPs. There is no standard format th
 
 ### Things to Consider
 
+SOP must be:
+
+  *  Readable
+
+  *  Consumable
+
+  *  Understandable
+
+  *  Actionable
+
+  * Measurable
+
 ### A Plan for Writing an SOP
 
 ### Five Guiding Principles
