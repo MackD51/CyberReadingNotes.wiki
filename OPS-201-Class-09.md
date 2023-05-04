@@ -28,18 +28,34 @@ SOP must be:
 
 1. Create a flowchart with all the procedures
 
-1. Combine all the related procedures together in order to make your SOP more concise
+2. Combine all the related procedures together in order to make your SOP more concise
+
+3. Make sure you have enough details
+
+4. Revise your flowchart to confirm that all the necessary steps were covered
+
+5. Write an overview that covers the topic of the SOP, its inputs, outputs, roles involved, and expected results.
 
 ### Five Guiding Principles
 
+  *  Keep it simple
 
+  * SOPs must be portable
 
-### Ready, Set, Write that SOP!
+  * Flowcharts and diagrams tell a story
+
+  * Consistency counts
+
+  * It's about the audience
 
 
 
 References
 
+Tedder, D. (2017, January 11). _So, You Want to Write an SOP._ https://www.thinkhdi.com/library/supportworld/2017/you-want-to-write-an-sop.aspx
+
 
 
 ## Things I want to know more about
+
+* Real examples of companies' SOPs 
