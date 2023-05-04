@@ -8,6 +8,8 @@ SOPs help to implement and enforce a policy as well as support consistency in ex
 
 ### Challenges in Writing SOPs
 
+There are no hard-written rules for writing SOPs. There is no standard format that is applicable to every organization. SOPs can become outdated very fast if they are not maintained properly.
+
 ### Things to Consider
 
 ### A Plan for Writing an SOP
