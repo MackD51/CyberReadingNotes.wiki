@@ -4,9 +4,7 @@ A Standard Operating Procedure, or SOP is a procedure that explains the activiti
 
 ### Why Are SOPs So Important?
 
-Sops help to implement and enforce a policy as well as support consistency in execution.
-
-Sops help to implement and enforce a policy.
+SOPs help to implement and enforce a policy as well as support consistency in execution.
 
 ### Challenges in Writing SOPs
 
