@@ -26,7 +26,13 @@ SOP must be:
 
 ### A Plan for Writing an SOP
 
+1. Create a flowchart with all the procedures
+
+1. Combine all the related procedures together in order to make your SOP more concise
+
 ### Five Guiding Principles
+
+
 
 ### Ready, Set, Write that SOP!
 
