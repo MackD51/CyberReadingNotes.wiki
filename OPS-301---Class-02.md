@@ -13,7 +13,7 @@
 * A port is an endpoint or channel that different types of data can be sent to. 
 * I think of a port like a metro station hub, with many buses all stopping and going to different places. 
 
-## **List and describe the ports used for the following****:**##
+## **List and describe the ports used for the following**: ##
 * **Telnet-** The telnet port is a network protocol port (port number 23) used for remote terminal connection and command-line interface communication over the Internet Protocol (IP) network
 
 * **SSH- **SSH port (port number 22) is a secure network protocol port used for encrypted remote login, secure file transfer, and secure remote command execution over IP networks.
