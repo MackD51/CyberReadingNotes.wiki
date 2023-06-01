@@ -1,11 +1,17 @@
 ## CIDR Block Notation & What is Network Segmentation ##
 
 ## CIDR Block Notation ##
-* What is CIDR notation? a CIDR block?
-* How many octets are found in an IPv4 address?
-* Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
-* What does the final digit after the “/” represent in an IPv4 address?
-* How many IP addresses are in the CIDR block 10.0.0.0/24?
+1. What is CIDR notation? A CIDR block? 
+*  CIDR notation is a method for expressing IP addresses and their associated network prefixes, where the prefix length indicates the number of 
+   significant bits in the network. A CIDR block refers to a range of IP addresses within a network that shares the same prefix length.
+2. How many octets are found in an IPv4 address? 
+*  An IPv4 address consists of four octets. Each octet is a group of 8 bits, with a total of 32 bits for the entire IPv4 address.
+3. Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
+*  0-255
+4. What does the final digit after the “/” represent in an IPv4 address?
+*  The final digit represents how many bits make up the mask
+5. How many IP addresses are in the CIDR block 10.0.0.0/24?
+* 256, although two of the IPs are usually reserved.
 
 
 
