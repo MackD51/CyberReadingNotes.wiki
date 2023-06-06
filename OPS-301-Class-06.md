@@ -19,7 +19,7 @@
 
 * Tampering of ports
 
-*Certain applications will not work while NAT is being used
+* Certain applications will not work while NAT is being used
 
 
 
