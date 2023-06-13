@@ -10,7 +10,7 @@
 
 2. **How does the way Windows Server receives updates differ from Windows Home and Pro?**
 
-* You pause updates on Windows Home, but disable updates altogether on Windows Server.
+* You can pause updates on Windows Home, but disable updates altogether on Windows Server.
 
 
 
