@@ -1,6 +1,6 @@
 ## **System Hardening With CIS Standards** ##
 
-1.** What are three benefits of following CIS Benchmarks?**
+1. **What are three benefits of following CIS Benchmarks?**
 
 2. **What are the seven core categories of CIS Benchmarks?**
 
