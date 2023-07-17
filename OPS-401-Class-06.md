@@ -2,7 +2,7 @@
 
 1. **You have been made responsible for the company’s file server. How would you preserve the three elements of the CIA triad?**
 
-
+To preserve confidentiality I would implement a strong access control system and make sure that only authorized users have access to any sensitive/confidential information. In addition, I would encrypt any sensitive files stored on the file server and use secure protocols for data transfer.
 
 2. **Explain how hashing verifies data integrity using non-technical terms.**
 
